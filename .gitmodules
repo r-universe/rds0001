@@ -17,6 +17,9 @@
 [submodule "euaiact"]
 	path = euaiact
 	url = https://github.com/rds0001/euaiact-r
+[submodule "financialinstrumentsaccounting"]
+	path = financialinstrumentsaccounting
+	url = https://github.com/cran/financialinstrumentsaccounting
 [submodule "largecardinals"]
 	path = largecardinals
 	url = https://github.com/rds0001/largecardinals-r
