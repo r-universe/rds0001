@@ -23,6 +23,9 @@
 [submodule "largecardinals"]
 	path = largecardinals
 	url = https://github.com/rds0001/largecardinals-r
+[submodule "pfandbriefcalc"]
+	path = pfandbriefcalc
+	url = https://github.com/rds0001/pfandbriefcalc-r
 [submodule "riskweightedassets"]
 	path = riskweightedassets
 	url = https://github.com/rds0001/risk-weighted-assets-r
