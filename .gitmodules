@@ -20,6 +20,9 @@
 [submodule "financialinstrumentsaccounting"]
 	path = financialinstrumentsaccounting
 	url = https://github.com/cran/financialinstrumentsaccounting
+[submodule "goedel"]
+	path = goedel
+	url = https://github.com/cran/goedel
 [submodule "largecardinals"]
 	path = largecardinals
 	url = https://github.com/rds0001/largecardinals-r
